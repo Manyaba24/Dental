@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sanjeevini Dental Care</title>
+  <link rel="stylesheet" href="/CSS/style.css">
+</head>
+
+
+<body>
+
+  <header class="header" id="top">
+  <div class="container nav-wrap">
+    <div class="logo" aria-label="Sanjeevini Dental Care">🦷 Sanjeevini Dental Care</div>
+    
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#appointment" class="btn-cta">Book Now</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const navToggle = document.querySelector(".nav-toggle");
+    const nav = document.querySelector(".nav");
+    const navLinks = document.querySelectorAll(".nav a");
+
+    // Toggle on hamburger click
+    navToggle.addEventListener("click", () => {
+      nav.classList.toggle("active");
+    });
+
+    // Close menu on link click
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+        nav.classList.remove("active");
+      });
+    });
+  });
+</script>
+
+
+
+ 
+  <section class="hero" id="home" role="banner">
+    <div class="container hero-inner">
+      <h1>Bright Smiles, Gentle Care</h1>
+      <p>Comprehensive family dentistry in Mysuru — painless treatments, modern equipment, and friendly professionals.</p>
+      <div class="hero-actions">
+        <a href="#appointment" class="btn-primary">Book an Appointment</a>
+        <a href="#services" class="btn-secondary">View Services</a>
+      </div>
+      <ul class="hero-badges" aria-label="Clinic highlights">
+        <li>✔ Painless Treatments</li>
+        <li>✔ Same-Day Appointments</li>
+        <li>✔ NABH-like Hygiene Protocols</li>
+      </ul>
+    </div>
+  </section>
+
+  
+  <section class="section" id="services" aria-labelledby="services-title">
+    <div class="container">
+      <h2 class="section-title" id="services-title">Our Dental Services</h2>
+      <div class="grid services-grid">
+        <article class="card service">
+          <h3>Dental Checkup & Cleaning</h3>
+          <p>Routine exams, digital X-rays, and ultrasonic cleaning to keep your smile healthy.</p>
+        </article>
+        <article class="card service">
+          <h3>Cosmetic Dentistry</h3>
+          <p>Teeth whitening, veneers, and smile makeovers tailored to you.</p>
+        </article>
+        <article class="card service">
+          <h3>Orthodontics (Braces & Aligners)</h3>
+          <p>Traditional braces and clear aligners for teens and adults.</p>
+        </article>
+        <article class="card service">
+          <h3>Root Canal Treatment</h3>
+          <p>Microscope-assisted RCT for painless, precise results.</p>
+        </article>
+        <article class="card service">
+          <h3>Dental Implants</h3>
+          <p>Single-tooth to full-arch implants with 3D planning.</p>
+        </article>
+        <article class="card service">
+          <h3>Pediatric Dentistry</h3>
+          <p>Gentle care for kids — sealants, fluoride, and habit counseling.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="section alt" id="about" aria-labelledby="about-title">
+    <div class="container about-wrap">
+      <div class="about-text">
+        <h2 class="section-title" id="about-title">About Sanjeevini Dental Care</h2>
+        <p>We are a modern, patient-first clinic in Mysuru focused on comfort and outcomes. From digital X-rays to intraoral scanners, we use technology to diagnose better and treat faster.</p>
+        <ul class="list-check">
+          <li>Experienced dentists & certified assistants</li>
+          <li>Transparent treatment plans & pricing</li>
+          <li>Sterilization with Class-B autoclave</li>
+        </ul>
+      </div>
+      <figure class="about-media" aria-label="Clinic photo">
+        <img src="/Assets/dental.jpg" alt="Dental chair and equipment (add your image URL)" />
+        <figcaption>Comfortable operatories with modern equipment.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  
+  <section class="section" id="doctors" aria-labelledby="doctors-title">
+    <div class="container">
+      <h2 class="section-title" id="doctors-title">Meet Our Doctors</h2>
+      <div class="grid team-grid">
+        <article class="card doctor">
+          <img src="../Assets/Ananyadr.jpg" alt="Dr. Ananya Rao, Principal Dentist (add image URL)">
+          <h3>Dr. Ananya Rao, MDS</h3>
+          <p>Principal Dentist — Implants & Cosmetic Dentistry</p>
+        </article>
+        <article class="card doctor">
+          <img src="../Assets/prshanthdr.jpg" alt="Dr. Karthik Menon, Orthodontist (add image URL)">
+          <h3>Dr. Karthik Menon, MDS</h3>
+          <p>Orthodontist — Braces & Clear Aligners</p>
+        </article>
+        <article class="card doctor">
+          <img src="../Assets/nehadr.jpg" alt="Dr. Neha Shetty, Pedodontist (add image URL)">
+          <h3>Dr. Neha Shetty, MDS</h3>
+          <p>Pedodontist — Child Dental Care</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section alt" id="pricing" aria-labelledby="pricing-title">
+    <div class="container">
+      <h2 class="section-title" id="pricing-title">Packages & Pricing</h2>
+      <div class="grid price-grid">
+        <article class="card price">
+          <h3>Basic Care</h3>
+          <p class="price-amount">₹999</p>
+          <ul>
+            <li>Consultation</li>
+            <li>Digital X-ray (1)</li>
+            <li>Scaling & Polishing</li>
+          </ul>
+          <a href="#appointment" class="btn-primary">Choose</a>
+        </article>
+        <article class="card price">
+          <h3>Cosmetic Boost</h3>
+          <p class="price-amount">₹3,999</p>
+          <ul>
+            <li>Consultation</li>
+            <li>Whitening Session</li>
+            <li>Smile Simulation</li>
+          </ul>
+          <a href="#appointment" class="btn-primary">Choose</a>
+        </article>
+        <article class="card price">
+          <h3>Ortho Plan</h3>
+          <p class="price-amount">Custom</p>
+          <ul>
+            <li>Braces / Aligners</li>
+            <li>Monthly Adjustments</li>
+            <li>Retainers</li>
+          </ul>
+          <a href="#appointment" class="btn-primary">Consult</a>
+        </article>
+      </div>
+      <p class="note">*Prices are indicative; final cost varies by case after evaluation.</p>
+    </div>
+  </section>
+
+ 
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <h2 class="section-title" id="faq-title">Frequently Asked Questions</h2>
+      <details class="faq">
+        <summary>Do teeth cleanings hurt?</summary>
+        <p>Most patients feel only minor vibration and sensitivity. We use topical anesthetics if needed.</p>
+      </details>
+      <details class="faq">
+        <summary>How long does a root canal take?</summary>
+        <p>Typically 45–90 minutes depending on the tooth and complexity.</p>
+      </details>
+      <details class="faq">
+        <summary>Are clear aligners effective?</summary>
+        <p>Yes, for many alignment issues. Our orthodontist will confirm suitability after assessment.</p>
+      </details>
+    </div>
+  </section>
+
+ 
+  <section class="section alt" id="appointment" aria-labelledby="appointment-title">
+    <div class="container">
+      <h2 class="section-title" id="appointment-title">Book an Appointment</h2>
+      <form class="form appointment-form" action="#" method="post" aria-label="Appointment form">
+        <div class="form-row">
+          <label for="fullName">Full Name</label>
+          <input id="fullName" name="fullName" type="text" placeholder="Your name" required>
+        </div>
+        <div class="form-row">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="+91 XXXXXXXXXX" pattern="[0-9+ ]{8,}" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@email.com">
+        </div>
+        <div class="form-row">
+          <label for="serviceSelect">Service</label>
+          <select id="serviceSelect" name="service">
+            <option>Dental Checkup</option>
+            <option>Cleaning & Polishing</option>
+            <option>Whitening</option>
+            <option>Root Canal</option>
+            <option>Braces / Aligners</option>
+            <option>Implants</option>
+            <option>Kids Dentistry</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="date">Preferred Date</label>
+          <input id="date" name="date" type="date" required>
+        </div>
+        <div class="form-row">
+          <label for="time">Preferred Time</label>
+          <input id="time" name="time" type="time">
+        </div>
+        <div class="form-row">
+          <label for="message">Notes</label>
+          <textarea id="message" name="message" rows="4" placeholder="Any concerns or requests?"></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Submit Request</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="container contact-wrap">
+      <div class="contact-info">
+        <h2 class="section-title" id="contact-title">Contact Us</h2>
+        <ul class="contact-list">
+          <li>📞 <a href="tel:+919110205531">+91 9353304050</a></li>
+          <li>📧 <a href="mailto:hello@sanjeevinidental.com">hello@sanjeevinidental.com</a></li>
+          <li>📍 Mysuru, Karnataka</li>
+          <li>🕒 Mon–Sat: 9:00 AM – 7:00 PM</li>
+        </ul>
+        <div class="contact-cta">
+          <a class="btn-secondary" href="#appointment">Book Now</a>
+          <a class="btn-outline" href="https://www.google.com/maps?q=12.2958,76.6394" target="_blank" rel="noopener">Open in Maps</a>
+        </div>
+      </div>
+      <div class="map-embed" aria-label="Map placeholder">
+        
+        <iframe title="Clinic Location"
+          src=""
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <p class="map-note">Add your Google Maps embed link to show the exact location.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Sanjeevini Dental Care. All rights reserved.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#top">Back to top ↑</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Tiny inline script just to set the year; remove if you don’t want JS -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
